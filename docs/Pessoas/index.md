@@ -22,7 +22,7 @@ Animadores, jesuítas e outras pessoas do movimento, por ordem alfabética.
 - [P](P/index.md) (49)
 - [Q](Q/index.md) (1)
 - [R](R/index.md) (67)
-- [S](S/index.md) (48)
+- [S](S/index.md) (49)
 - [T](T/index.md) (44)
 - [V](V/index.md) (23)
 - [X](X/index.md) (1)

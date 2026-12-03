@@ -30,6 +30,7 @@
 - [Sofia Antunes](Sofia%20Antunes.md)
 - [Sofia Azevedo Cardoso](Sofia%20Azevedo%20Cardoso.md)
 - [Sofia Castilho](Sofia%20Castilho.md)
+- [Sofia Coelho](Sofia%20Coelho.md)
 - [Sofia Fernandes](Sofia%20Fernandes.md)
 - [Sofia Fonseca](Sofia%20Fonseca.md)
 - [Sofia Rebelo](Sofia%20Rebelo.md)
