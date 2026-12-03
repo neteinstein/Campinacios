@@ -9,7 +9,7 @@ Animadores dos Campinácios
 - [Animadores do CSJB](Animadores%20do%20CSJB.md)
 - [Jesuítas](Jesu%C3%ADtas.md)
 
-## Páginas nesta categoria (1040)
+## Páginas nesta categoria (1041)
 
 - [Abel Bandeira](../Pessoas/A/Abel%20Bandeira.md)
 - [Adriana Gil](../Pessoas/A/Adriana%20Gil.md)
@@ -959,6 +959,7 @@ Animadores dos Campinácios
 - [Sofia Antunes](../Pessoas/S/Sofia%20Antunes.md)
 - [Sofia Azevedo Cardoso](../Pessoas/S/Sofia%20Azevedo%20Cardoso.md)
 - [Sofia Castilho](../Pessoas/S/Sofia%20Castilho.md)
+- [Sofia Coelho](../Pessoas/S/Sofia%20Coelho.md)
 - [Sofia Fernandes](../Pessoas/S/Sofia%20Fernandes.md)
 - [Sofia Fonseca](../Pessoas/S/Sofia%20Fonseca.md)
 - [Sofia Rebelo](../Pessoas/S/Sofia%20Rebelo.md)

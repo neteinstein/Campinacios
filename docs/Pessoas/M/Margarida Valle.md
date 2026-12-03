@@ -3,7 +3,7 @@
 ### Acampamentos
 
 - **Participante:**
-    - 1989 [Mimosas 89](../../Acampamentos/1989/Mimosas%2089.md)
+    - 1988 [Mimosas 88](../../Acampamentos/1988/Mimosas%2088.md)
     - 1993 [Quinta da Gorda](../../Acampamentos/1993/Quinta%20da%20Gorda.md)
 - **Formação:**
     - 1993 [Faísca](../../Acampamentos/1993/Fa%C3%ADsca.md)

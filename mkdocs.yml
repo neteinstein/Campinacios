@@ -72,6 +72,7 @@ nav:
   - "Início": index.md
   - "Acampamentos":
     - Acampamentos/index.md
+    - "1988": Acampamentos/1988/index.md
     - "1989": Acampamentos/1989/index.md
     - "1990": Acampamentos/1990/index.md
     - "1991": Acampamentos/1991/index.md

@@ -1,6 +1,6 @@
 # Todos os artigos
 
-1552 artigos e, em itálico, os 346 nomes alternativos que apontam para eles, como na página especial "Todas as páginas" da wiki. As páginas marcadas com 🔒 são restritas.
+1553 artigos e, em itálico, os 346 nomes alternativos que apontam para eles, como na página especial "Todas as páginas" da wiki. As páginas marcadas com 🔒 são restritas.
 
 ## A
 
@@ -1299,7 +1299,7 @@
 - [Miguel Poço](Pessoas/M/Miguel%20Po%C3%A7o.md)
 - [Miguel Ressurreição](Pessoas/M/Miguel%20Ressurrei%C3%A7%C3%A3o.md)
 - *Mimas* → [Mariana Rato](Pessoas/M/Mariana%20Rato.md)
-- [Mimosas 89](Acampamentos/1989/Mimosas%2089.md)
+- [Mimosas 88](Acampamentos/1988/Mimosas%2088.md)
 - *Mocamfe* → [MOCAMFE](Movimento/MOCAMFE.md)
 - [MOCAMFE](Movimento/MOCAMFE.md)
 - [Mogofores (Anadia)](Restrito/Locais%20de%20Acampamento/Mogofores%20%28Anadia%29.md) 🔒
@@ -1774,6 +1774,7 @@
 - [Sofia Antunes](Pessoas/S/Sofia%20Antunes.md)
 - [Sofia Azevedo Cardoso](Pessoas/S/Sofia%20Azevedo%20Cardoso.md)
 - [Sofia Castilho](Pessoas/S/Sofia%20Castilho.md)
+- [Sofia Coelho](Pessoas/S/Sofia%20Coelho.md)
 - [Sofia Fernandes](Pessoas/S/Sofia%20Fernandes.md)
 - [Sofia Fonseca](Pessoas/S/Sofia%20Fonseca.md)
 - *Sofia Pinelas* → [Ana Sofia Pinelas](Pessoas/A/Ana%20Sofia%20Pinelas.md)

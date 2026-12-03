@@ -133,6 +133,7 @@ Quando tiveres dúvidas do que é ser mamã de acampamento lembra-te como é (ex
 - [Sílvia Lobo](../Pessoas/S/S%C3%ADlvia%20Lobo.md)
 - [Sílvia Sepúlveda](../Pessoas/S/S%C3%ADlvia%20Sep%C3%BAlveda.md)
 - [Sofia Ângelo](../Pessoas/S/Sofia%20%C3%82ngelo.md)
+- [Sofia Coelho](../Pessoas/S/Sofia%20Coelho.md)
 - [Teresa Cortês Ferreira](../Pessoas/T/Teresa%20Cort%C3%AAs%20Ferreira.md)
 - [Teresa Sá](../Pessoas/T/Teresa%20S%C3%A1.md)
 

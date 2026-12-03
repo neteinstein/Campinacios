@@ -3,6 +3,7 @@
 As categorias da Wikinácios.
 
 - [Acampamentos](Acampamentos.md)
+- [Acampamentos de 1988](Acampamentos%20de%201988.md)
 - [Acampamentos de 1989](Acampamentos%20de%201989.md)
 - [Acampamentos de 1990](Acampamentos%20de%201990.md)
 - [Acampamentos de 1991](Acampamentos%20de%201991.md)
