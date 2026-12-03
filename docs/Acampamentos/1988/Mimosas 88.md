@@ -1,6 +1,8 @@
-# Mimosas 89
+# Mimosas 88
 
-O **Mimosas 89** foi um acampamento realizado em 1989 na casa das Mimosas, em Tremelgas, na Serra da Estrela, ainda antes de o movimento ter a denominação Campinácios e de se terem definido os escalões. Foi um campo com animadores do [CAMTIL](../../Movimento/Camtil.md).
+O **Mimosas 88** foi um acampamento de Aranhiços do [CAMTIL](../../Movimento/Camtil.md) realizado em Julho de 1988 na casa das Mimosas, em Tremelgas, na Serra da Estrela.
+
+Foi um campo pré-Campinácios: o [CSJB](../../Movimento/CSJB.md) ofereceu-o ao CAMTIL, como terceiro acampamento do escalão de Aranhiços, em troca da inserção de dez alunos do colégio nos outros dois. Não é por isso um acampamento dos Campinácios nem tem escalão dos Campinácios, mas foi uma das experiências que estiveram na [origem do movimento](../../Movimento/Campin%C3%A1cios.md#origem-dos-campinácios).
 
 ### Animadores
 
@@ -18,4 +20,4 @@ O **Mimosas 89** foi um acampamento realizado em 1989 na casa das Mimosas, em Tr
 | Categorias |
 | --- |
 | [Acampamentos](../../Categorias/Acampamentos.md) |
-| [Acampamentos de 1989](../../Categorias/Acampamentos%20de%201989.md) |
+| [Acampamentos de 1988](../../Categorias/Acampamentos%20de%201988.md) |

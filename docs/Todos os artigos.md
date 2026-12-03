@@ -1299,7 +1299,7 @@
 - [Miguel Poço](Pessoas/M/Miguel%20Po%C3%A7o.md)
 - [Miguel Ressurreição](Pessoas/M/Miguel%20Ressurrei%C3%A7%C3%A3o.md)
 - *Mimas* → [Mariana Rato](Pessoas/M/Mariana%20Rato.md)
-- [Mimosas 89](Acampamentos/1989/Mimosas%2089.md)
+- [Mimosas 88](Acampamentos/1988/Mimosas%2088.md)
 - *Mocamfe* → [MOCAMFE](Movimento/MOCAMFE.md)
 - [MOCAMFE](Movimento/MOCAMFE.md)
 - [Mogofores (Anadia)](Restrito/Locais%20de%20Acampamento/Mogofores%20%28Anadia%29.md) 🔒
