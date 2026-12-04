@@ -4,41 +4,54 @@ name: Fechar issues do PR integrado
 # com "Closes #N" (ou Fixes/Resolves, e as outras formas). O GitHub devia
 # fazê-lo sozinho, mas nem sempre liga ou fecha as issues (PR #109 e #111);
 # este passo garante que ficam fechadas. Uma issue já fechada fica como está.
+#
+# Corre no push para o main e vai buscar o PR integrado a partir do commit.
+# Antes usava `pull_request_target`, mas o GitHub passou a bloquear esse
+# evento por omissão nos repositórios públicos (as execuções acabavam em
+# «Startup failure»).
 on:
-  pull_request_target:
-    types: [closed]
+  push:
     branches: [main]
 
 permissions:
+  contents: read
   issues: write
+  pull-requests: read
 
 jobs:
   fechar:
-    if: github.event.pull_request.merged == true
     runs-on: ubuntu-24.04
     steps:
       - name: Fechar as issues indicadas
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
-          PR: ${{ github.event.pull_request.number }}
-          CORPO: ${{ github.event.pull_request.body }}
+          SHA: ${{ github.sha }}
         run: |
-          numeros=$(printf '%s\n' "$CORPO" \
-            | grep -oiE '\b(close[sd]?|fix(e[sd])?|resolve[sd]?)[[:space:]]*:?[[:space:]]+#[0-9]+' \
-            | grep -oE '[0-9]+$' | sort -un || true)
-          if [ -z "$numeros" ]; then
-            echo "O PR #$PR não indica issues a fechar."
+          prs=$(gh api "repos/$GH_REPO/commits/$SHA/pulls" \
+            --jq '.[] | select(.merged_at != null and .base.ref == "main") | .number')
+          if [ -z "$prs" ]; then
+            echo "O commit $SHA não vem de um PR integrado."
             exit 0
           fi
-          for n in $numeros; do
-            estado=$(gh issue view "$n" --json state -q .state 2>/dev/null || echo "INEXISTENTE")
-            case "$estado" in
-              OPEN)
-                gh issue close "$n" --reason completed \
-                  --comment "Fechada automaticamente: o PR #$PR foi integrado."
-                echo "Issue #$n fechada." ;;
-              CLOSED) echo "Issue #$n já estava fechada." ;;
-              *) echo "::warning::#$n não é uma issue deste repositório." ;;
-            esac
+          for PR in $prs; do
+            CORPO=$(gh api "repos/$GH_REPO/pulls/$PR" --jq '.body // ""')
+            numeros=$(printf '%s\n' "$CORPO" \
+              | grep -oiE '\b(close[sd]?|fix(e[sd])?|resolve[sd]?)[[:space:]]*:?[[:space:]]+#[0-9]+' \
+              | grep -oE '[0-9]+$' | sort -un || true)
+            if [ -z "$numeros" ]; then
+              echo "O PR #$PR não indica issues a fechar."
+              continue
+            fi
+            for n in $numeros; do
+              estado=$(gh issue view "$n" --json state -q .state 2>/dev/null || echo "INEXISTENTE")
+              case "$estado" in
+                OPEN)
+                  gh issue close "$n" --reason completed \
+                    --comment "Fechada automaticamente: o PR #$PR foi integrado."
+                  echo "Issue #$n fechada." ;;
+                CLOSED) echo "Issue #$n já estava fechada." ;;
+                *) echo "::warning::#$n não é uma issue deste repositório." ;;
+              esac
+            done
           done
