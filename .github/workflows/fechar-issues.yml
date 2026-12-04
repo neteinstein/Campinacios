@@ -9,6 +9,9 @@ name: Fechar issues do PR integrado
 # Antes usava `pull_request_target`, mas o GitHub passou a bloquear esse
 # evento por omissão nos repositórios públicos (as execuções acabavam em
 # «Startup failure»).
+#
+# Não ter issues a fechar não é um erro: o passo termina sempre com sucesso
+# e só deixa avisos quando alguma coisa não se pôde fazer.
 on:
   push:
     branches: [main]
@@ -28,30 +31,40 @@ jobs:
           GH_REPO: ${{ github.repository }}
           SHA: ${{ github.sha }}
         run: |
-          prs=$(gh api "repos/$GH_REPO/commits/$SHA/pulls" \
-            --jq '.[] | select(.merged_at != null and .base.ref == "main") | .number')
+          if ! prs=$(gh api "repos/$GH_REPO/commits/$SHA/pulls" \
+            --jq '.[] | select(.merged_at != null and .base.ref == "main") | .number'); then
+            echo "::warning::Não foi possível saber de que PR vem o commit $SHA; não há issues a fechar."
+            exit 0
+          fi
           if [ -z "$prs" ]; then
-            echo "O commit $SHA não vem de um PR integrado."
+            echo "::notice::O commit $SHA não vem de um PR integrado; não há issues a fechar."
             exit 0
           fi
           for PR in $prs; do
-            CORPO=$(gh api "repos/$GH_REPO/pulls/$PR" --jq '.body // ""')
+            if ! CORPO=$(gh api "repos/$GH_REPO/pulls/$PR" --jq '.body // ""'); then
+              echo "::warning::Não foi possível ler a descrição do PR #$PR."
+              continue
+            fi
             numeros=$(printf '%s\n' "$CORPO" \
               | grep -oiE '\b(close[sd]?|fix(e[sd])?|resolve[sd]?)[[:space:]]*:?[[:space:]]+#[0-9]+' \
               | grep -oE '[0-9]+$' | sort -un || true)
             if [ -z "$numeros" ]; then
-              echo "O PR #$PR não indica issues a fechar."
+              echo "::notice::O PR #$PR não indica issues a fechar."
               continue
             fi
             for n in $numeros; do
               estado=$(gh issue view "$n" --json state -q .state 2>/dev/null || echo "INEXISTENTE")
               case "$estado" in
                 OPEN)
-                  gh issue close "$n" --reason completed \
-                    --comment "Fechada automaticamente: o PR #$PR foi integrado."
-                  echo "Issue #$n fechada." ;;
+                  if gh issue close "$n" --reason completed \
+                    --comment "Fechada automaticamente: o PR #$PR foi integrado."; then
+                    echo "Issue #$n fechada."
+                  else
+                    echo "::warning::Não foi possível fechar a issue #$n."
+                  fi ;;
                 CLOSED) echo "Issue #$n já estava fechada." ;;
                 *) echo "::warning::#$n não é uma issue deste repositório." ;;
               esac
             done
           done
+          exit 0
