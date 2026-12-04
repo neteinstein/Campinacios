@@ -1,0 +1,46 @@
+name: Comparar com o Zensical
+
+# Fase 1 da migração para o Zensical (issue #275): constrói o site também com
+# o Zensical e compara-o com o do MkDocs, sem mexer no que se publica.
+# Não bloqueia nada: se ficar vermelho, a troca deixou de ser segura e é
+# preciso ver porquê antes da fase 2, mas o pedido pode ser integrado.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zensical-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  comparar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      # Cada gerador no seu ambiente: as versões fixadas não são as mesmas.
+      - name: Instalar o MkDocs e o Zensical
+        run: |
+          python3 -m venv /tmp/mkdocs
+          /tmp/mkdocs/bin/pip install -r requirements.txt
+          python3 -m venv /tmp/zensical
+          /tmp/zensical/bin/pip install -r requirements-zensical.txt
+          /tmp/zensical/bin/python -m playwright install --with-deps chromium
+      - name: Construir com o MkDocs
+        run: /tmp/mkdocs/bin/mkdocs build --strict --site-dir /tmp/site-mkdocs
+      - name: Construir com o Zensical
+        run: |
+          /tmp/zensical/bin/zensical build --clean --strict
+          mv site /tmp/site-zensical
+      - name: Comparar os dois sites
+        run: /tmp/mkdocs/bin/python scripts/comparar_zensical.py comparar /tmp/site-mkdocs /tmp/site-zensical
+      - name: Verificar a janela de pesquisa em português
+        if: ${{ !cancelled() }}
+        run: /tmp/zensical/bin/python scripts/comparar_zensical.py pesquisa /tmp/site-zensical

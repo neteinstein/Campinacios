@@ -46,6 +46,8 @@ markdown_extensions:
   - admonition
   - attr_list
   - md_in_html
+  # O MkDocs já a aplica por omissão; fica explícita para o Zensical (#275).
+  - fenced_code
   - toc:
       permalink: true
       slugify: !!python/object/apply:pymdownx.slugs.slugify

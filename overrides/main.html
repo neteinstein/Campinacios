@@ -26,4 +26,7 @@
   <meta name="twitter:title" content="{{ titulo }}">
   <meta name="twitter:description" content="{{ descricao }}">
   <meta name="twitter:image" content="{{ imagem }}">
+  {# Textos da janela de pesquisa do Zensical em português (ver o ficheiro).
+     Tem de vir antes do bundle do tema, por isso não está em extra_javascript. #}
+  <script src="{{ 'assets/pesquisa-pt.js' | url }}"></script>
 {% endblock %}

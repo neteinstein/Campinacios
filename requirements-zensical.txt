@@ -1,0 +1,21 @@
+# Só para o job «Comparar com o Zensical» (.github/workflows/zensical.yml),
+# que constrói o site também com o Zensical para preparar a migração
+# (issue #275). O site continua a ser publicado com o requirements.txt.
+# Todas as versões estão fixadas: o Zensical ainda está na 0.x.
+zensical==0.1.5
+zensical-ui==0.0.44
+
+# Dependências indirectas (geradas com `pip freeze`, Python 3.13).
+click==8.5.1
+Jinja2==3.1.6
+Markdown==3.11
+MarkupSafe==3.0.4
+pathspec==1.1.1
+Pygments==2.21.0
+pymdown-extensions==12.1
+PyYAML==6.0.4
+tomli==2.5.0
+
+# Para a verificação da janela de pesquisa no navegador.
+greenlet==3.5.6
+playwright==1.65.3
