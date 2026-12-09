@@ -12,10 +12,6 @@
 - [Animadores Livres](../../Cargos/Animador%20Livre.md) - [Martinho Lucas Pires](../../Pessoas/M/Martinho%20Lucas%20Pires.md), [Duarte Nuno Dias](../../Pessoas/D/Duarte%20Nuno%20Dias.md) e [António Pimenta](../../Pessoas/A/Ant%C3%B3nio%20Pimenta.md)
 - [Capelão](../../Cargos/Capel%C3%A3o.md) - [João Goulão](../../Pessoas/J/Jo%C3%A3o%20Goul%C3%A3o.md) sj
 - [Capelão](../../Cargos/Capel%C3%A3o.md) - [Francisco Cortês Ferreira](../../Pessoas/F/Francisco%20Cort%C3%AAs%20Ferreira.md) sj
-
-### Participantes
-
-- [Vasco Lucas Pires](../../Pessoas/V/Vasco%20Lucas%20Pires.md)
 - [Animadores](../../Categorias/Animadores.md) - [Madalena Pires](../../Pessoas/M/Madalena%20Pires.md)
 
 ## Participantes que se tornaram animadores
