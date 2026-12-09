@@ -13,10 +13,6 @@
 - [Capelão](../../Cargos/Capel%C3%A3o.md) - [Domingos Perloiro](../../Pessoas/D/Domingos%20Perloiro.md) sj
 - [Animadores Livres](../../Cargos/Animador%20Livre.md) - [Miguel Ressurreição](../../Pessoas/M/Miguel%20Ressurrei%C3%A7%C3%A3o.md), [Teresa Cunha](../../Pessoas/T/Teresa%20S%C3%A1.md) e Sá, [Teresa Calheiros de Sá](../../Pessoas/T/Teresa%20Calheiros%20de%20S%C3%A1.md), [Rita Sousa](../../Pessoas/R/Rita%20Sousa.md), [Joana Aguiar](../../Pessoas/J/Joana%20Aguiar.md), [Joca](../../Pessoas/J/Joca.md) e [Joana Ferreira](../../Pessoas/J/Joana%20Ferreira%20%28CC%29.md)
 
-### Participantes
-
-- [Vasco Lucas Pires](../../Pessoas/V/Vasco%20Lucas%20Pires.md)
-
 ## Hino
 
 O hino deste campo está no [Cantinácio](../../Movimento/Cantin%C3%A1cio/Campin%C3%A1cios.md#descola).

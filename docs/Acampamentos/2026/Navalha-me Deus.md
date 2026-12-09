@@ -11,10 +11,6 @@
 - [Capelão](../../Cargos/Capel%C3%A3o.md) - [Vasco Lucas Pires](../../Pessoas/V/Vasco%20Lucas%20Pires.md) sj
 - [Capelão](../../Cargos/Capel%C3%A3o.md) - [Luís Onofre](../../Pessoas/L/Lu%C3%ADs%20Onofre.md) sj
 
-### Participantes
-
-Ana Isabel Martins, Beatriz Sobral, Leonor Dias, Margarida Ferreira, Gabriel Ponte, Beatriz Bettencourt, Carolina Sampaio, Lourenço Martins, Luís Monteiro, Madalena Lopes, Madalena Vale, Manuel Varela, Margarida Francisco, Mariana Cortez, Pedro Oliveira (Oli), Rita Caeiro, Sofia Antunes, Zé Matias
-
 ## Participantes que se tornaram animadores
 
 - [Ana Isabel Martins](../../Pessoas/A/Ana%20Isabel%20Martins.md)
