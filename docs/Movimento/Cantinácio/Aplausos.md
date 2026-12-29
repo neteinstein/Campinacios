@@ -10,7 +10,7 @@ Voltar ao [Cantinácio](../Cantin%C3%A1cio.md).
 
 ## Origem dos aplausos {#origem-dos-aplausos}
 
-Nos acampamentos, um aplauso pode ser uma pequena representação. Os gestos, os sons e os cânticos a que no escutismo português se chama também *salvas* encontram paralelo nas práticas dos fogos de campo escutistas. A tradição está ligada ao ambiente criado pelos primeiros acampamentos do movimento, no início do século XX, sob a influência de Robert Baden-Powell. Não se conhece um inventor ou uma data exacta para o primeiro aplauso deste género.
+Nos acampamentos, um aplauso pode ser uma pequena representação. No escutismo português, estes aplausos eram originalmente chamados *salvas*. Os gestos, os sons e os cânticos encontram paralelo nas práticas dos fogos de campo escutistas. A tradição está ligada ao ambiente criado pelos primeiros acampamentos do movimento, no início do século XX, sob a influência de Robert Baden-Powell. Não se conhece um inventor ou uma data exacta para o primeiro aplauso deste género.
 
 ### O ritmo do Fogo de Conselho
 
