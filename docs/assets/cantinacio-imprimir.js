@@ -231,6 +231,15 @@
         return seccao;
       }
 
+      // A explicação dos aplausos imprime-se antes das salvas, sem entrar na sua numeração.
+      if (seccao.pagina === "Aplausos") {
+        var origem = filhos.findIndex(function (el) { return el.id === "origem-dos-aplausos"; });
+        seccao.origem = [];
+        for (var j = origem + 1; origem >= 0 && j < filhos.length && filhos[j].tagName !== "H2"; j++) {
+          seccao.origem.push(limpar(filhos[j], url));
+        }
+      }
+
       var musicas = [];
       var actual = null;
       var dentro = false;
@@ -614,6 +623,25 @@
           });
           return feito;
         }
+        if (s.origem && s.origem.length) {
+          livro.pagina("textual", 2, "Origem dos aplausos");
+          var grupos = [];
+          s.origem.forEach(function (el) {
+            var e = doc.importNode(el, true);
+            if (e.tagName === "H3") {
+              var grupo = livro.el("div", "grupo-texto");
+              grupo.appendChild(e);
+              grupos.push(grupo);
+            } else if (grupos.length && grupos[grupos.length - 1].tagName === "DIV" &&
+                       grupos[grupos.length - 1].children.length === 1 &&
+                       grupos[grupos.length - 1].firstElementChild.tagName === "H3") {
+              grupos[grupos.length - 1].appendChild(e);
+            } else {
+              grupos.push(e);
+            }
+          });
+          grupos.forEach(function (g) { livro.colocar(g, false); });
+        }
         var p2 = livro.pagina("musicas", 2, s.capa ? null : s.titulo);
         primeira = primeira || p2;
         entradas.push({ seccao: s.titulo, pagina: primeira });
@@ -810,6 +838,7 @@
     ".textual .coluna > * { margin-top: 0; }",
     ".textual .coluna > .grupo-texto:first-child > h2 { margin-top: 0; }",
     ".textual h2 { margin: 3mm 0 2mm; font: 600 15pt Oswald, 'Arial Narrow', sans-serif; text-transform: uppercase; }",
+    ".textual h3 { margin: 3mm 0 2mm; font: 600 12pt Oswald, 'Arial Narrow', sans-serif; }",
     ".textual p, .textual li { font-size: 10pt; line-height: 1.42; margin: 0 0 2.2mm; }",
     ".textual ol, .textual ul { margin: 0 0 2.2mm; padding-left: 6mm; }",
     ".textual pre { margin: 0 0 2.2mm; font: 9.5pt 'Courier New', Courier, monospace; white-space: pre-wrap; }",

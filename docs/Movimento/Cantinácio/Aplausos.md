@@ -8,6 +8,28 @@ Palmas, aplausos e gritos de roda, da secção «Não há palmas nos Campinácio
 
 Voltar ao [Cantinácio](../Cantin%C3%A1cio.md).
 
+## Origem dos aplausos {#origem-dos-aplausos}
+
+Nos acampamentos, um aplauso pode ser uma pequena representação. Os gestos, os sons e os cânticos a que no escutismo português se chama também *salvas* encontram paralelo nas práticas dos fogos de campo escutistas. A tradição está ligada ao ambiente criado pelos primeiros acampamentos do movimento, no início do século XX, sob a influência de Robert Baden-Powell. Não se conhece um inventor ou uma data exacta para o primeiro aplauso deste género.
+
+### O ritmo do Fogo de Conselho
+
+O serão à volta da fogueira costuma passar da animação inicial a um momento mais calmo e reflexivo. As salvas permitem variar a reacção às apresentações e orientar a energia da roda. Daí a regra de campo de evitar palmas e assobios convencionais durante certos fogos, dando lugar aos aplausos combinados.
+
+### Os rituais de campo
+
+Baden-Powell trouxe para o escutismo referências das suas experiências militares e do contacto com povos africanos, visíveis em alguns dos rituais que o movimento adoptou. O Grande Uivo dos Lobitos é um exemplo de ritual colectivo. Neste ambiente, os grupos desenvolveram maneiras próprias de celebrar e de reforçar a pertença à patrulha ou ao grupo. A ligação directa de cada salva a uma dessas tradições é difícil de estabelecer.
+
+### A roda inteira participa
+
+Na palma da chuva, no aplauso do foguetão ou no da melancia, o grupo acompanha gestos e sons. A participação colectiva pode facilitar a entrada dos mais tímidos na brincadeira e oferecer a cada apresentação uma reacção acolhedora.
+
+### A troca entre acampamentos
+
+Os intercâmbios e os Jamborees Mundiais, iniciados em 1920, criaram ocasiões para conhecer práticas de outros grupos. Uma salva é fácil de ensinar e de levar para outro campo. A circulação de versões e a invenção local ajudam a explicar a variedade de aplausos em campos de férias e noutros movimentos juvenis.
+
+Para saber mais, veja-se a [história do escutismo da Organização Mundial do Movimento Escutista](https://www.scout.org/who-we-are/scout-movement/scoutings-history) e a descrição dos [elementos de um fogo de campo da Scouting America](https://troopleader.scouting.org/ceremonies/campfires/). Estas fontes enquadram a tradição e o programa dos fogos de campo.
+
 ## Índice (138 aplausos)
 
 - [A MOSCA QUE NÃO MORRE](#a-mosca-que-nao-morre)
