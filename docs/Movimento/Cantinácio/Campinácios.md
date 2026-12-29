@@ -8,7 +8,7 @@ Músicas nascidas nos acampamentos dos [Campinácios](../Campin%C3%A1cios.md) e 
 
 Voltar ao [Cantinácio](../Cantin%C3%A1cio.md).
 
-## Índice (85 músicas)
+## Índice (86 músicas)
 
 - [HINO DOS CAMPINÁCIOS](#hino-dos-campinacios) — Hino dos Campinácios (2025)
 - [ABENÇOAI SENHOR 2](#abencoai-senhor-2)
@@ -45,6 +45,7 @@ Voltar ao [Cantinácio](../Cantin%C3%A1cio.md).
 - [FALÉSIA](#falesia) — Hino do Campo Falésia (2005)
 - [FAZ AS MALAS](#faz-as-malas) — Musical “Vida de Campo”
 - [FRANGO E A GALINHA](#frango-e-a-galinha)
+- [GENÉRICO DA NOVELA (MAIOR EVENTO DE SEMPRE)](#generico-da-novela-maior-evento-de-sempre) — Genérico da Novela do Campo Maior Evento de Sempre (2023)
 - [GENÉRICO DA NOVELA (ORIENTU)](#generico-da-novela-orientu) — Genérico da Novela do Campo OrienTu (2008)
 - [GLÓRIA A TI / NON NOBIS](#gloria-a-ti-non-nobis) — Cântico de oração do Campo Non Nobis (2026)
 - [HINO DE CAMPO](#hino-de-campo) — Campo OPA (2007)
@@ -1154,6 +1155,45 @@ Que separou o frango da galinha
 E o frango coitadinho na panela acabou
 E a galinha coitadinha nunca mais dançou!
 ```
+
+### GENÉRICO DA NOVELA (MAIOR EVENTO DE SEMPRE) {#generico-da-novela-maior-evento-de-sempre}
+
+*Genérico da Novela do Campo [Maior Evento de Sempre em Portugal, Maior Até que a Mega Feijoada da Ponte Vasco da Gama](../../Acampamentos/2023/Maior%20Evento%20de%20Sempre%20em%20Portugal%2C%20Maior%20At%C3%A9%20que%20a%20Mega%20Feijoada%20da%20Ponte%20Vasco%20da%20Gama.md) (2023)*
+
+Bruxo, Fernando Nogueira, feiticeiro  
+Herói, bruxo de Fafe a tempo inteiro  
+Ao serviço de Deus, contra as forças de Satanás em Lisboa
+
+Mestre supremo  
+da arte do bruxedo,  
+mau olhado e pragas  
+para ele não são brinquedo
+
+Sempre pronto a ajudar  
+E a curar também
+
+Com o grilo, o Pedro Abrunhosa  
+e o Ronaldo  
+Formam uma equipa sem igual  
+Para poder  
+A jornada defender
+
+Um evento maior até  
+Que a mega feijoada  
+Da Vasco da Gama  
+Que vais ter de salvar  
+E como o grilo encontrar  
+Qual é o teu griiiii
+
+Bruxo, Fernando Nogueira, feiticeiro  
+Herói, bruxo de Fafe a tempo inteiro  
+Ao serviço de Deus, contra as forças de Satanás
+
+Bruxo, Fernando Nogueira, feiticeiro  
+Herói, bruxo de Fafe a tempo inteiro  
+Ao serviço de Deus, contra as forças de Satanás em Lisboa
+
+<audio controls src="../../assets/musicas/Cantin%C3%A1cio/Gen%C3%A9rico%20da%20Novela%20%28Maior%20Evento%20de%20Sempre%2C%202023%29.m4a"></audio><br>Gravação do genérico da novela
 
 ### GENÉRICO DA NOVELA (ORIENTU) {#generico-da-novela-orientu}
 
