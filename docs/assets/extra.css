@@ -660,3 +660,67 @@
 .md-typeset .wk-assinatura {
   text-align: right;
 }
+
+/* Caixa de pesquisa das músicas do Cantinácio (assets/pesquisa-musicas.js) */
+.wk-pesquisa-musicas {
+  max-width: 34rem;
+  margin: 1em 0;
+}
+
+.wk-pesquisa-musicas input {
+  box-sizing: border-box;
+  width: 100%;
+  font: inherit;
+  padding: 0.5em 0.75em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 4px;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .wk-pesquisa-musicas__estado {
+  margin: 0.4em 0 0;
+  font-size: 0.75em;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .wk-pesquisa-musicas__resultados {
+  margin: 0.4em 0 0;
+  padding-left: 1.4em;
+  max-height: 24rem;
+  overflow-y: auto;
+}
+
+.md-typeset .wk-pesquisa-musicas__resultados li {
+  margin-bottom: 0.3em;
+}
+
+.wk-pesquisa-musicas__seccao {
+  color: var(--md-default-fg-color--light);
+}
+
+.wk-pesquisa-musicas__excerto {
+  display: block;
+  font-size: 0.8em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Letras e acordes das músicas (assets/cantinacio-musicas.js): os acordes
+   sempre a negrito e a música encolhida para caber na largura do ecrã. */
+.md-typeset .wk-acorde {
+  font-weight: 700;
+}
+
+.md-typeset pre .wk-regua {
+  position: absolute;
+  top: 0;
+  left: -9999px;
+  white-space: pre;
+  font-weight: 700;
+}
+
+/* Em ecrãs estreitos, as músicas aproveitam quase toda a largura: com menos
+   espaço à volta, a letra precisa de encolher menos para caber. */
+@media screen and (max-width: 30em) {
+  .md-typeset pre > code.language-text { padding-right: 0.4em; padding-left: 0.4em; }
+}

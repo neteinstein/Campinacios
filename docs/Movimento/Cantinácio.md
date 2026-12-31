@@ -39,6 +39,8 @@ E tu também, porque *you really care for music, don’t you?*
 
     O botão **Cantinácio Virtual** gera um PDF, pronto a descarregar e a imprimir, com todas as letras e acordes do Wikinácios, aumentando em largas centenas a edição física de 2019. Antes de o gerar, escolhem-se as secções de músicas que deve ter, se vão as Musiquitas, o Manual de Instruções, as Escalas, as Lengalengas e os Aplausos (por esta ordem) e, nas músicas com duas versões, se vai a original, a versão simplificada do Cantinácio de 2019 ou as duas. Também se pode gerar só com as secções da roda (Musiquitas, Lengalengas e Aplausos). Mantém-se a paginação à maneira do Cantinácio de 2019, com o Prefácio, índice e números de página. Se se escolher, antes das Musiquitas vai a secção **Música Viva**, com um QR Code para o vídeo de cada música que o tenha.
 
+    A **caixa de pesquisa** aqui por baixo procura em todas as músicas da versão online: escreva parte do título, do autor ou da letra e as músicas que aparecem levam à letra e aos acordes aqui no site.
+
     O botão **Cantinácio Original** abre o PDF do Cantinácio de 2019 (3.ª edição), tal como foi feito para imprimir, com as ilustrações e o índice originais.
 
     O botão **Camtilena Virtual** permite o download da versão pública da 10.ª Edição da Camtilena no site do [Camtil](Camtil.md). O seu [Prefácio](Cantin%C3%A1cio/Camtilena%20Pref%C3%A1cio.md) é do Pe. [António Sant'Ana](../Pessoas/A/Ant%C3%B3nio%20Sant%27Ana.md), sj.
@@ -48,6 +50,8 @@ E tu também, porque *you really care for music, don’t you?*
     - Cantinácio Virtual — <span data-contador="cantinacio-virtual">…</span>
     - Cantinácio Original — <span data-contador="cantinacio-original">…</span>
     - Camtilena Virtual — <span data-contador="camtilena-virtual">…</span>
+
+<div class="wk-pesquisa-musicas" markdown="0"></div>
 
 ## Letras e acordes
 
